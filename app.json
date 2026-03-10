@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "mzansisays",
+    "name": "MzansiSays",
     "slug": "mzansisays",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -10,21 +10,82 @@
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#1c1a15"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mzansisays.mzansisays",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "config": {
+        "googleMapsApiKey": "AIzaSyDhIt1816ljknXhFg8xtKr0kdRwlLnnnlY"
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#1c1a15"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.mzansisays.mzansisays",
+      "googleServicesFile": "./google-services.json",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyDhIt1816ljknXhFg8xtKr0kdRwlLnnnlY"
+        }
+      },
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "mzansisays"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "@react-native-firebase/app",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static"
+          }
+        }
+      ],
+      "./withReactNativeMaps",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#1c1a15",
+          "image": "./assets/splash-icon.png",
+          "resizeMode": "contain",
+          "android": {
+            "backgroundColor": "#1c1a15",
+            "image": "./assets/splash-icon-android.png",
+            "imageWidth": 800,
+            "resizeMode": "contain"
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a3187a21-9550-4072-9fb1-03a7a9b559c7"
+      }
     }
   }
 }

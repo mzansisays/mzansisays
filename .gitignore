@@ -32,6 +32,14 @@ yarn-error.*
 
 # local env files
 .env*.local
+.env
+
+# Firebase / Google services (contain API keys)
+GoogleService-Info.plist
+google-services.json
+
+# Claude
+.claude/
 
 # typescript
 *.tsbuildinfo
