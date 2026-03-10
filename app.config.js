@@ -20,7 +20,7 @@ export default {
         ITSAppUsesNonExemptEncryption: false,
       },
       config: {
-        googleMapsApiKey: process.env.GOOGLE_API_KEY,
+        googleMapsApiKey: process.env.GOOGLE_API_KEY_IOS,
       },
     },
     android: {
@@ -34,7 +34,7 @@ export default {
       googleServicesFile: process.env.GOOGLE_SERVICES_JSON,
       config: {
         googleMaps: {
-          apiKey: process.env.GOOGLE_API_KEY,
+          apiKey: process.env.GOOGLE_API_KEY_ANDROID,
         },
       },
       intentFilters: [
